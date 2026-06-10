@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+[<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -852,3 +852,4 @@ loadData(); updateNavBadges(); renderDashboard();
 </script>
 </body>
 </html>
+](https://wa.me/9929545238?text=Nasha%20Stop%20ke%20baare%20mein%20jaanna%20chahta%20hoon%2C%20please%20help%20karo)
